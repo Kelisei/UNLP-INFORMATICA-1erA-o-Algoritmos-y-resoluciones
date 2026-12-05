@@ -9,6 +9,13 @@
 - `TALLER/PASCAL/` — prácticas en Pascal
 - Resoluciones y parciales
 
+## Parciales y finales
+
+- [Finales CADP](CADP/) — 2015, 2018, 2019 y 2020.
+- [Parcial de Taller](parcial.pas)
+- [Parciales de concurrencia](TALLER/CONCURRENTE/PRACTICA%204%20Y%20PARCIALES/)
+- [Parciales Java](TALLER/JAVA/PARCIALES/)
+
 ## Correlativas
 
 - `SI106`
