@@ -4,15 +4,16 @@
 
 [← Índice central](https://github.com/Kelisei/facultad#plan-2021) · [README del repo](README.md)
 
-## Contenido del repo
+## Teoría y prácticas
 
-- `TALLER/PASCAL/` — prácticas en Pascal
-- Resoluciones y parciales
+- [CADP](CADP/) — ejercicios y finales.
+- [OC](OC/) — Organización de Computadoras.
+- [TALLER](TALLER/) — Pascal, Java y concurrente.
+- [Parcial de Taller](parcial.pas)
 
 ## Parciales y finales
 
-- [Finales CADP](CADP/) — 2015, 2018, 2019 y 2020.
-- [Parcial de Taller](parcial.pas)
+- [Finales CADP](CADP/)
 - [Parciales de concurrencia](TALLER/CONCURRENTE/PRACTICA%204%20Y%20PARCIALES/)
 - [Parciales Java](TALLER/JAVA/PARCIALES/)
 
