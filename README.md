@@ -1,3 +1,8 @@
+<!-- plan-2021 -->
+> 📚 **Plan 2021 · Lic. en Sistemas** · `SI107` · 1.er año · 2.º semestre
+> [Índice del repo](INDICE.md) · [Índice central](https://github.com/Kelisei/facultad#plan-2021)
+<!-- /plan-2021 -->
+
 <h1 align="center">🖥️Algoritmos Utiles🖥️</h1>
 
 Este es un repositorio donde pienso guardar todos los algoritmos realizados durante el la carrera, por ahora solo de taller en adelante.
